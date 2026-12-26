@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>고려대장경 목록 시스템</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&amp;family=Noto+Serif+KR:wght@300;400;600&amp;family=Noto+Serif+SC:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&amp;family=Noto+Serif+KR:wght@300;400;600;700&amp;family=Noto+Serif+SC:wght@400;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root {
     --accent: #2d5a5a;
@@ -17,6 +17,54 @@
     --bg: #ffffff;
     --th-bg: #f8f6f1;
     --row-hover: #f2ede4;
+    /* 상단 헤더 — 오렌지 · 금색 조화 */
+    --orange: #CC5B1E;
+    --orange-deep: #8F3F10;
+    --gold-warm: #B38A3F;
+    --muted: #726A5B;
+    --line-warm: #DCD2BB;
+  }
+  /* ---------- 상단 헤더 (대장경비교목록) ---------- */
+  header.site-header {
+    padding: 56px 24px 36px;
+    max-width: 980px;
+    margin: 0 auto 32px;
+    text-align: center;
+    border-bottom: 1px solid var(--line-warm);
+  }
+  header.site-header .project-tag {
+    font-family: 'IBM Plex Mono', 'Noto Sans KR', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-warm);
+    margin-bottom: 10px;
+  }
+  header.site-header .kicker {
+    font-family: 'IBM Plex Mono', 'Noto Sans KR', monospace;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--orange);
+    margin-bottom: 14px;
+  }
+  header.site-header .hero-title {
+    font-family: 'Noto Serif KR', 'Noto Serif SC', serif;
+    font-weight: 700;
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 0 0 10px;
+    letter-spacing: 0.02em;
+    color: var(--orange-deep);
+  }
+  header.site-header p.sub {
+    color: var(--muted);
+    font-size: 14.5px;
+    font-family: 'Noto Sans KR', sans-serif;
+    margin: 0;
+  }
+  @media (max-width: 520px) {
+    header.site-header { padding: 36px 16px 24px; margin-bottom: 20px; }
+    header.site-header .kicker { font-size: 10px; letter-spacing: 0.18em; }
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', sans-serif; padding: 24px 24px 80px; font-size: 14px; }
@@ -172,6 +220,12 @@
 </style>
 </head>
 <body>
+<header class="site-header">
+<div class="project-tag">a Buddhapada project</div>
+<div class="kicker">Comparative Catalogue of the Buddhist Canon</div>
+<h1 class="hero-title">大藏經比較目錄</h1>
+<p class="sub">불교문헌 비교목록</p>
+</header>
 <div class="container">
 <div class="controls">
 <div class="search-wrap">
